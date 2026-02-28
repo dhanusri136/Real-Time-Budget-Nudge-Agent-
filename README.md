@@ -1,0 +1,1 @@
+Budget Nudge Agent is a fun, interactive app that helps users track expenses and stay within budget. It gives personalized humorous nudges based on spending, category, and user-selected personalities like angry dad, sarcastic friend, or joker.
